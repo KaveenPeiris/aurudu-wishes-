@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Avurudu Final Boss</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<!-- BACKGROUND SLIDER -->
+<div class="slider">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Sri_Lankan_New_Year.jpg" class="slide active">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Kiribat.jpg" class="slide">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Kokis.jpg" class="slide">
+</div>
+
+<div class="container">
+    <h1>🎉 Sinhala & Tamil New Year 🎉</h1>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <div class="wish-box">
+        <p id="wish"></p>
+    </div>
+
+    <button onclick="generateWish()">✨ Generate Wish</button>
+
+    <button onclick="shareWhatsApp()">📤 WhatsApp</button>
+    <button onclick="shareFacebook()">📘 Facebook</button>
+
+    <!-- Upload Background -->
+    <input type="file" id="upload" accept="image/*">
+
+    <!-- Koha Sound -->
+    <button onclick="playKoha()">🐦 Koha Sound</button>
+
+    <!-- Oil Lamp -->
+    <div class="lamp">
+        🪔
+        <div class="flame"></div>
+    </div>
+
+    <!-- Music -->
+    <audio id="music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3">
+    </audio>
+
+    <button onclick="toggleMusic()">🎵 Play / Pause Music</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
